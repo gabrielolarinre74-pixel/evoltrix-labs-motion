@@ -1,0 +1,737 @@
+/* Studio, services and forms */
+.clients {
+  padding: 46px 0 70px;
+  border-block: 1px solid var(--edge);
+}
+.space .eyebrow {
+  margin: 0;
+}
+.small {
+  font-size: 15px;
+  font-weight: 550;
+  gap: 9px;
+  min-height: 42px;
+}
+.marks {
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px 10px;
+  margin-top: 40px;
+}
+.mark {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #33473f;
+  font-size: clamp(17px, 2vw, 34px);
+  line-height: 1.05;
+  font-weight: 560;
+  letter-spacing: -0.047em;
+}
+.mark:hover,
+.row:hover,
+.jobTitle:hover,
+.link:hover {
+  color: #a64413;
+}
+.mark:nth-child(n + 6) {
+  font-size: clamp(15px, 1.45vw, 24px);
+}
+.mark1 {
+  font-weight: 780;
+}
+.spark {
+  font-weight: 400;
+  font-size: 1.22em;
+}
+.mark2 {
+  font-size: clamp(14px, 1.46vw, 25px);
+  letter-spacing: 0.045em;
+  transform: scaleY(1.13);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+.mark3 {
+  font:
+    400 clamp(20px, 2.12vw, 34px) Georgia,
+    serif;
+}
+.mark4 {
+  font-weight: 850;
+  font-style: italic;
+  letter-spacing: -0.07em;
+}
+.windows {
+  width: 0.87em;
+  height: 0.87em;
+  display: inline-block;
+  background:
+    linear-gradient(transparent 46%, var(--paper) 46% 54%, transparent 54%),
+    linear-gradient(
+      90deg,
+      currentColor 46%,
+      transparent 46% 54%,
+      currentColor 54%
+    );
+}
+.services > div:first-child {
+  position: sticky;
+  top: 17vh;
+  align-self: start;
+}
+.row,
+.jobTitle {
+  width: 100%;
+  border-top: 1px solid var(--edge);
+  text-align: left;
+  padding: 26px 0;
+  gap: 22px;
+  font-size: clamp(21px, 1.8vw, 34px);
+  font-weight: 510;
+  letter-spacing: -0.036em;
+  transition: color 0.2s;
+}
+.row svg:last-child {
+  margin-left: auto;
+  transition: rotate 0.3s;
+}
+.row:hover svg:last-child {
+  rotate: 90deg;
+}
+.row:last-child {
+  border-bottom: 1px solid var(--edge);
+}
+.row .serviceIcon {
+  width: 29px;
+  height: 29px;
+}
+.process,
+footer {
+  background: #14271f;
+  color: var(--paper);
+}
+.process .space {
+  color: #dee3d9;
+}
+.cycle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px 3vw;
+  margin: 58px 0 44px;
+}
+.cycle button {
+  font-size: 5.32vw;
+  letter-spacing: -0.063em;
+  color: #b1bbb4;
+  line-height: 1.05;
+  transition: color 0.2s;
+}
+.cycle button[aria-pressed="true"],
+.cycle button:hover {
+  color: #ff9f66;
+}
+.step {
+  border-top: 1px solid #ffffff4a;
+  padding-top: 33px;
+  align-items: start;
+  gap: 36px;
+}
+.step p {
+  max-width: 540px;
+  color: #f3f6f2;
+  min-height: 4.6em;
+  animation: step 0.48s var(--ease);
+}
+@keyframes step {
+  from {
+    opacity: 0.4;
+    transform: translateY(9px);
+  }
+}
+.step button {
+  white-space: nowrap;
+}
+.studioPic {
+  height: min(74svh, 58vw);
+  overflow: hidden;
+  background: #b4ab94;
+}
+.studioPic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 47%;
+  will-change: transform;
+}
+.studio .duo > div > p {
+  margin: 0 0 20px;
+  max-width: 605px;
+}
+.contact {
+  background: #e7ebe2;
+}
+.notice {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 23px;
+}
+.fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.ant-form input,
+.ant-form textarea {
+  caret-color: #af4208;
+}
+.ant-form input::placeholder,
+.ant-form textarea::placeholder {
+  color: #687269;
+}
+.success > svg {
+  height: 38px;
+  width: 38px;
+}
+.success button,
+.success h3,
+.success p {
+  margin-top: 16px;
+}
+.attach {
+  padding: 12px;
+  border: 1px dashed #829288;
+  border-radius: 10px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+footer {
+  padding: 60px 0 30px;
+}
+footer nav {
+  margin: 54px 0;
+  flex-wrap: wrap;
+}
+.note {
+  font-size: 14px;
+  border-top: 1px solid #ffffff52;
+  padding-top: 25px;
+  gap: 18px;
+  color: #d5dfd9;
+}
+.note a {
+  white-space: nowrap;
+  gap: 6px;
+}
+.note svg {
+  width: 16px;
+}
+.careerIntro {
+  align-items: center;
+  padding: 165px 0 85px;
+}
+.careerIntro img {
+  border-radius: 16px;
+  width: 100%;
+  aspect-ratio: 1.1;
+  object-fit: cover;
+}
+.careerIntro a {
+  margin-top: 26px;
+}
+#openings {
+  border-top: 1px solid var(--edge);
+  padding-top: 65px;
+}
+.count {
+  vertical-align: top;
+  font-size: 24px;
+  margin-left: 14px;
+  letter-spacing: 0;
+  color: #a64612;
+}
+#openings .notice {
+  margin: 18px 0;
+}
+#openings .ant-segmented {
+  margin-bottom: 32px;
+  max-width: 100%;
+}
+.jobTitle small {
+  display: block;
+  margin-top: 9px;
+  letter-spacing: 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+.up {
+  rotate: 180deg;
+}
+.jobInfo {
+  padding: 0 0 27px;
+  max-width: 700px;
+}
+.jobInfo p {
+  margin: 12px 0 20px;
+}
+.jobInfo > div {
+  font-size: 14px;
+  gap: 10px;
+}
+.privacy {
+  max-width: 740px;
+  padding-top: 160px;
+}
+.privacy h3 {
+  margin: 46px 0 12px;
+  letter-spacing: -0.035em;
+}
+.privacy a {
+  text-decoration: underline;
+}
+@media (min-width: 1800px) {
+  .story {
+    max-width: 610px;
+  }
+  .bar {
+    height: 110px;
+  }
+}
+@media (max-width: 1020px) {
+  :root {
+    --gutter: 5vw;
+  }
+  .bar {
+    height: 80px;
+  }
+  .bar nav {
+    gap: 20px;
+    font-size: 14px;
+  }
+  .brand {
+    font-size: 21px;
+  }
+  .brand svg {
+    width: 31px;
+  }
+  .discuss {
+    font-size: 14px;
+    padding: 11px 17px;
+  }
+  .intro p {
+    width: 48vw;
+    max-width: 425px;
+  }
+  .story {
+    width: 34vw;
+  }
+  .story h2 {
+    font-size: 5.8vw;
+  }
+  .row {
+    gap: 13px;
+  }
+  .duo {
+    gap: 5%;
+  }
+  .fields {
+    display: block;
+  }
+}
+@media (max-width: 860px) {
+  .bar nav {
+    display: none;
+  }
+  .bar {
+    display: flex;
+  }
+  .discuss {
+    margin-left: auto;
+    margin-right: 12px;
+  }
+  .menu {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 42px;
+  }
+  .menu svg {
+    height: 25px;
+    width: 25px;
+  }
+  .menuList {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    font-size: 22px;
+    gap: 3px;
+  }
+  .intro h1 {
+    font-size: 8.2vw;
+  }
+  .backdrop {
+    object-position: 63% 50%;
+  }
+  .story p {
+    font-size: 16px;
+  }
+  .story .eyebrow {
+    margin-bottom: 15px;
+  }
+  .object {
+    container-type: size;
+  }
+  .screen {
+    height: min(84cqh, 128cqw);
+  }
+  .marks {
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-around;
+  }
+  .row {
+    font-size: 18px;
+  }
+  .row .serviceIcon {
+    width: 24px;
+  }
+}
+@media (max-width: 760px) {
+  :root {
+    --gutter: 5.5vw;
+  }
+  h1 {
+    font-size: clamp(45px, 11vw, 68px);
+  }
+  h2 {
+    font-size: clamp(40px, 10vw, 58px);
+  }
+  .bar,
+  .opaque .bar {
+    height: 69px;
+  }
+  .brand {
+    font-size: 20px;
+    gap: 6px;
+  }
+  .brand svg {
+    width: 29px;
+  }
+  .discuss {
+    padding: 9px 14px;
+    gap: 7px;
+    font-size: 13px;
+    margin-right: 4px;
+  }
+  .discuss svg {
+    width: 16px;
+  }
+  .eyebrow {
+    font-size: 11px;
+    margin-bottom: 15px;
+    letter-spacing: 0.115em;
+  }
+  .pill,
+  .link,
+  .textlink {
+    font-size: 15px;
+    gap: 14px;
+  }
+  .pill {
+    min-height: 48px;
+    padding: 0 20px;
+  }
+  .block {
+    padding-block: 69px;
+  }
+  .duo {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+  }
+  .duo > div,
+  .duo form {
+    width: 100%;
+  }
+  .duo > div > p {
+    margin-top: 18px;
+  }
+  .services > div:first-child {
+    position: static;
+  }
+  .row,
+  .jobTitle {
+    font-size: 20px;
+    padding: 22px 0;
+  }
+  .marks {
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+    gap: 28px 16px;
+    margin-top: 25px;
+  }
+  .mark {
+    font-size: 21px;
+  }
+  .mark2 {
+    font-size: 17px;
+  }
+  .mark4 {
+    grid-column: 1/-1;
+  }
+  .mark:nth-child(n + 6) {
+    font-size: 16px;
+    text-align: center;
+  }
+  .clients {
+    padding: 28px 0 44px;
+  }
+  .cycle {
+    gap: 18px 24px;
+    margin: 38px 0;
+  }
+  .cycle button {
+    font-size: clamp(31px, 9vw, 48px);
+  }
+  .step {
+    align-items: start;
+    flex-direction: column;
+    gap: 17px;
+  }
+  .step p {
+    min-height: 6.1em;
+    font-size: 16px;
+  }
+  .studioPic {
+    height: 49svh;
+    min-height: 315px;
+  }
+  footer {
+    padding: 42px 0 24px;
+  }
+  footer nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px 12px;
+    margin: 36px 0;
+  }
+  .note {
+    font-size: 13px;
+  }
+  .careerIntro {
+    padding: 118px 0 45px;
+  }
+  .careerIntro img {
+    aspect-ratio: 1.45;
+  }
+  .privacy {
+    padding-top: 115px;
+  }
+  .privacy h3 {
+    font-size: 26px;
+    margin-top: 28px;
+  }
+  #openings .ant-segmented-item-label {
+    font-size: 13px;
+    padding-inline: 6px;
+  }
+}
+@media (max-width: 760px) and (orientation: portrait) {
+  .intro {
+    width: 91%;
+    top: 17%;
+    translate: 0;
+  }
+  .intro h1 {
+    font-size: min(11.3vw, 7.55svh);
+    line-height: 1.09;
+    letter-spacing: -0.055em;
+  }
+  .intro h1 em {
+    font-size: 1.16em;
+  }
+  .intro p {
+    width: 62vw;
+    max-width: 340px;
+    font-size: 16px;
+    margin: 19px 0 24px;
+    line-height: 1.46;
+  }
+  .backdrop {
+    object-position: 72% 50%;
+  }
+  .scene2 .backdrop {
+    object-position: 86% 50%;
+  }
+  .shade,
+  .scene1 .shade,
+  .scene2 .shade {
+    background:
+      linear-gradient(180deg, #0a191b91, #06141133 60%, #06100fc9),
+      linear-gradient(90deg, #021816ac, transparent 98%);
+  }
+  .heroBase {
+    bottom: 4.4svh;
+  }
+  .scroll {
+    font-size: 13px;
+    gap: 8px;
+  }
+  .scroll span {
+    width: 32px;
+    height: 32px;
+  }
+  .slideControls {
+    gap: 7px;
+  }
+  .slideControls button {
+    width: 40px;
+    height: 40px;
+  }
+  .counter {
+    gap: 8px;
+    margin-right: 4px;
+    font-size: 12px;
+  }
+  .line {
+    width: 28px;
+  }
+  .object {
+    top: 11.5%;
+    left: 5.5%;
+    width: 89%;
+    height: 39%;
+  }
+  .screen {
+    height: 87cqh;
+  }
+  .browser {
+    width: min(82cqw, 127cqh);
+  }
+  .story {
+    top: 54%;
+    width: 89%;
+    translate: 0;
+  }
+  .story h2 {
+    font-size: min(11.8vw, 6.4svh);
+    margin-bottom: 9px;
+  }
+  .story .eyebrow {
+    margin-bottom: 12px;
+  }
+  .story p {
+    margin: 12px 0 10px;
+    font-size: clamp(15px, 1.95svh, 18px);
+    max-width: 480px;
+  }
+  .projectNav {
+    bottom: 2svh;
+  }
+  .projectNav button {
+    font-size: 13px;
+  }
+}
+@media (min-width: 761px) and (max-aspect-ratio: 4/5) {
+  .screen {
+    height: 74cqh;
+  }
+  .object {
+    height: 60%;
+    top: 22%;
+  }
+  .backdrop {
+    object-position: 66% center;
+  }
+}
+@media (max-width: 380px) {
+  .brand {
+    font-size: 18px;
+  }
+  .intro p {
+    font-size: 15px;
+    margin-block: 15px;
+  }
+  .scroll span,
+  .counter {
+    display: none;
+  }
+  .row {
+    font-size: 17px;
+  }
+  #openings .ant-segmented-item-label {
+    padding-inline: 4px;
+    font-size: 12px;
+  }
+}
+.static .rail {
+  height: auto;
+}
+.static .stage {
+  position: relative;
+  overflow: visible;
+  height: auto;
+  padding-top: max(620px, 100svh);
+}
+.static .plate {
+  height: max(620px, 100svh);
+}
+.static .intro {
+  top: max(302px, 50svh);
+  translate: 0 -50%;
+}
+.static .heroBase {
+  top: calc(max(620px, 100svh) - 82px);
+  bottom: auto;
+}
+.static .workStories {
+  padding: 55px var(--gutter);
+}
+.static .story {
+  position: static;
+  opacity: 1;
+  width: 100%;
+  translate: 0;
+  padding-bottom: 60px;
+}
+.static .still {
+  display: block;
+  width: 100%;
+  max-height: 60vh;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 28px;
+}
+.static .object,
+.static .landscape:not(:first-child) {
+  display: none;
+}
+.static .studioPic {
+  clip-path: none !important;
+}
+.static .studioPic img {
+  transform: none !important;
+}
+@media (max-height: 589px) and (orientation: landscape) {
+  .intro h1 {
+    font-size: clamp(40px, 7vw, 73px);
+  }
+  .bar {
+    height: 64px;
+  }
+  .slideControls button {
+    width: 38px;
+    height: 38px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
